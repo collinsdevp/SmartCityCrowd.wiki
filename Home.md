@@ -2,4 +2,4 @@ In this wiki I will tell you how to configure this app to work with eclipse indi
 
 **Step 1** : Install eclipse indigo
 
-**Step 2** :
+**Step 2** : "TBC"
