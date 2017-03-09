@@ -6,7 +6,7 @@ In this wiki I will tell you how to configure this app to work with eclipse indi
 
 **Step 3** : install emulator to test app on computer, if you're using intel chip, you dont need to install emulator because eclipse will have resources to run in built emulator based on intel chip
 
-**Step 4** : in addition to step 2, download Genymotion and virtual box manager all-in-one software to test app on computer, then link it to work with esclipse, https://www.genymotion.com/plugins/
+**Step 4** : in addition to step 3, download Genymotion and virtual box manager all-in-one software to test app on computer, then link it to work with esclipse, https://www.genymotion.com/plugins/
 
 **Step 4.1**  if you dont see any thing, uncheck the "Group items by category"
 
