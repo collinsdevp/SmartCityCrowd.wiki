@@ -1,0 +1,1 @@
+How the application works -- PHP & Android
