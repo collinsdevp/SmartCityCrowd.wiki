@@ -1,1 +1,1 @@
-# Bug issue(s)
+# Bug issues
