@@ -1,1 +1,1 @@
-How the application works -- PHP & Android
+# How the application works -- PHP & Android
