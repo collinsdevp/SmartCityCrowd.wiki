@@ -4,3 +4,5 @@
 *  <a href="#">How the application works</a>
  * <a href="#">How to use app </a>
 *  <a href="#">Bug issue(s)</a>
+*  <a href="#"About project </a>
+*  <a href="#">Contributors for this project </a>
