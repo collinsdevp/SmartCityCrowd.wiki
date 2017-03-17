@@ -5,4 +5,4 @@
  * <a href="https://github.com/colllz/IRS/wiki/How-to-use-the-application---IRS">How to use app </a>
 *  <a href="https://github.com/colllz/IRS/wiki/Bug-issues">Bug issue(s)</a>
 *  <a href="https://github.com/colllz/IRS/wiki/About-Project">About project </a>
-*  <a href="#"> Team members (developer & analyzer) </a>
+*  <a href="https://github.com/colllz/IRS/wiki/Team-members"> Team members (developer & analyzer) </a>
