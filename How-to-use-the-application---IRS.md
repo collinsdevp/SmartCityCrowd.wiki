@@ -2,7 +2,7 @@
 
 In order to use SafetySense; you can either opt to collect accelerometer reading as a guest or uniquely with your MAC ID
 
-## Collecting Accelerometer as guest
+## Collecting Accelerometer data as guest
  *  From here:
 
 ![](https://github.com/colllz/Img/blob/master/Capture3_.PNG)
@@ -13,7 +13,7 @@ In order to use SafetySense; you can either opt to collect accelerometer reading
 
 ![](https://github.com/colllz/Img/blob/master/Capture6.PNG)
 
-##  Collecting Accelerometer as a memeber
+##  Collecting Accelerometer data as a memeber
  *  Click on use Mac Address
 
 ![](https://github.com/colllz/Img/blob/master/Capture7.PNG)
