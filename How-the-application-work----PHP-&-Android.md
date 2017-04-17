@@ -6,3 +6,4 @@
 
 * In the PHP i receive the data from andriod
 
+![](https://github.com/colllz/Img/blob/master/Capture2.PNG)
