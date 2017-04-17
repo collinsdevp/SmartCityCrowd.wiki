@@ -1,5 +1,7 @@
 # How to use the application
 
+* ## View data at website <a href="http://irscloud.000webhostapp.com/index.php"> SafetySense </a>
+
 In order to use SafetySense; you can either opt to collect accelerometer reading as a guest or uniquely with your MAC ID
 
 ## Collecting Accelerometer data as guest
