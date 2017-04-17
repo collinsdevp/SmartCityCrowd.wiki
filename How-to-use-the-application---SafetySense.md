@@ -26,3 +26,13 @@ In order to use SafetySense; you can either opt to collect accelerometer reading
 ![](https://github.com/colllz/Img/blob/master/Capture8.PNG)
 
 ![](https://github.com/colllz/Img/blob/master/Capture9.PNG)
+
+
+## Click archive to save to file to download
+
+![](https://github.com/colllz/Img/blob/master/Capture6.PNG)
+
+
+## Download archived file, same feature for members
+
+![](https://github.com/colllz/Img/blob/master/Capture14.PNG)
