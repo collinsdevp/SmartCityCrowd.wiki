@@ -7,7 +7,7 @@ In order to use SafetySense; you can either opt to collect accelerometer reading
 
 ![](https://github.com/colllz/Img/blob/master/Capture3_.PNG)
 
-* *  Go to accelerometer activity then start and transfer, it saves at the homepage
+ *  Go to accelerometer activity then start and transfer, it saves at the homepage
 
 ![](https://github.com/colllz/Img/blob/master/Capture4.PNG)
 
