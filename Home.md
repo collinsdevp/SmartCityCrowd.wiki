@@ -1,6 +1,7 @@
-### Table of contents
 
 ![](https://github.com/colllz/Img/blob/master/Capture10.PNG)
+
+### Table of contents
 
 *  <a href="https://github.com/colllz/IRS/wiki/How-to-configure-eclipse-indigo-and-emulator">Configure eclipse with an emulator</a>
  * <a href="https://github.com/colllz/IRS/wiki/How-to-use-the-application---IRS">How to use app - Android Application </a>
