@@ -26,8 +26,6 @@ private void insertToDatabase(final String truncate, final String sec, final Str
                 HttpResponse response = httpClient.execute(httpPost);
 
                 HttpEntity entity = response.getEntity();
-                //is = entity.getContent();
-
 
             } catch (ClientProtocolException e) {
 
