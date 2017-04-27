@@ -7,10 +7,6 @@ private void insertToDatabase(final String truncate, final String sec, final Str
         @Override
         protected String doInBackground(String... params) {
 
-            //InputStream is = null;
-        	
-          
-
             try {
                 List<NameValuePair> nameValuePairs = new ArrayList<NameValuePair>();
                 nameValuePairs.add(new BasicNameValuePair("truncate", truncate));
@@ -98,3 +94,4 @@ if($truncate == '1')
 	$results = $conn->query( $sql_query );
 	}
 }
+```
