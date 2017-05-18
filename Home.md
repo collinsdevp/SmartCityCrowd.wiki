@@ -1,5 +1,5 @@
 
-### <a href ="www.smartcitycloud.000webhostapp.com">SmartCityCrowd</a>
+### <a href ="http://www.smartcitycloud.000webhostapp.com">SmartCityCrowd</a>
 <br>
 
 Table of contents
