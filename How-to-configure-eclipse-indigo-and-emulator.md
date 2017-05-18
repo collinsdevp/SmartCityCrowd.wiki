@@ -15,5 +15,3 @@
 **Step 5.1** go to window> preferences> android and point to android sdk
 
 **Step 6** install the required packages in android sdk to enable GUI building on eclipse
-
--- Finshed --
