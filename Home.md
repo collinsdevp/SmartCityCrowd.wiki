@@ -1,7 +1,8 @@
 
-### SmartCityCrowd
+### <a href ="smartcitycloud.000webhostapp.com">SmartCityCrowd</a>
 <br>
-### Table of contents
+
+Table of contents
 
 *  <a href="https://github.com/colllz/IRS/wiki/How-to-configure-eclipse-indigo-and-emulator">Configure eclipse with an emulator</a>
  * <a href="https://github.com/colllz/IRS/wiki/How-to-use-the-application---SafetySense">How to use SafetySense - Android Application </a>
