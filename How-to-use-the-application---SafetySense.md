@@ -5,7 +5,7 @@ In order to use SafetySense; you can either opt to collect accelerometer reading
 ## Collecting Accelerometer data as guest
  *  From here:
 
-![](https://github.com/colllz/Img/blob/master/Capture3_.PNG)
+![](https://github.com/colllz/Img/blob/master/Screenshot_2017-05-18-01-39-29.png)
 
  *  Go to accelerometer activity then start and transfer, it saves at the homepage
 
@@ -16,9 +16,7 @@ In order to use SafetySense; you can either opt to collect accelerometer reading
 ##  Collecting Accelerometer data as a memeber
  *  Click on use Mac Address
 
-![](https://github.com/colllz/Img/blob/master/Capture7.PNG)
-
-
+![](https://github.com/colllz/Img/blob/master/Screenshot_2017-05-18-01-41-48.png)
  *  Go to accelerometer activity then transfer, view readings at "user mapping" in website; put you mac id without colon
 
 ![](https://github.com/colllz/Img/blob/master/Capture8.PNG)
