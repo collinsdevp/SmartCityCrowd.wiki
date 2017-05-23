@@ -15,7 +15,7 @@ For the graph shown below we can observe the x values for 200 seconds. The peak 
 
 Using ArcMap the highest points were searched for on each individual run report, to see if they coincided in the same area. For this particular x graph which represents the shift between left and right happened to coincide at about the 1000 m mark from the starting point. Below is a screenshotted image of the coinciding points. Points also coincided at at 2650 m mark. The left and right images show the different distances.
 
-The graph below shows the direction of motion, that is why we can see that it is much more stable throught the 200 seconds. This variable begins at 10 for the x because of the phone’s vertical orientation. Once peak points were inserted into ARCMap points were not coinciding at a certain  point. This could be due to sudden braking. We can see a cluster of high points at the beginning when average speed is barely being reached. Some of the images shown below are screenshoted to demonstrate some of the peak points for run 3 which seemed to have the highest peak points in the first 400 meters of the run.
+The graph below shows the direction of motion, that is why we can see that it is much more stable through the 200 seconds. This variable begins at 10 for the x because of the phone’s vertical orientation. Once peak points were inserted into ARCMap points were not coinciding at a certain  point. This could be due to sudden braking. We can see a cluster of high points at the beginning when average speed is barely being reached. Some of the images shown below are screenshotted to demonstrate some of the peak points for run 3 which seemed to have the highest peak points in the first 400 meters of the run.
 This image from ARCMap shows peak points at an approximate distance of 400 meters from the starting point.
 
 
@@ -36,7 +36,13 @@ The following graphs are just used to demonstrate the emphasis of the peak point
 
 
 
-The following graphs are the standard deviation graph for each individual reading. The standard deviation was changing greatly throughout. This could have been experienced due to inaccuracy in the placement of the phone which could have increased the vibration throughout the runs.    
+The following graphs are the standard deviation graph for eahc individual reading. The standard deviation was changing greatly throughout. This could have been experienced due to inaccuracy in the placement of the phone which could have increased the vibration throughout the runs.  
+Graph 7: Standard Deviation of x
+ 
+Graph 8: Standard Deviation of y
+ 
+Graph 9: Standard Deviation of z
+In conclusion, the use of the accelerometer can be used to gather information such as changes in road conditions, behavior of driver (ex. sudden braking), and direction of driver can be found. For future works, one can analyze smaller segments repeating the same route to test the accuracy of accelerometer. Also try to analyze another measurement to see if further relationships can be found between all three variables.
 
  
 ![](https://github.com/colllz/Img/blob/master/102.png)
