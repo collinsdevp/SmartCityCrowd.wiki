@@ -44,5 +44,4 @@ Graph 8: Standard Deviation of y
 Graph 9: Standard Deviation of z
 In conclusion, the use of the accelerometer can be used to gather information such as changes in road conditions, behavior of driver (ex. sudden braking), and direction of driver can be found. For future works, one can analyze smaller segments repeating the same route to test the accuracy of accelerometer. Also try to analyze another measurement to see if further relationships can be found between all three variables.
 
- 
-![](https://github.com/colllz/Img/blob/master/102.png)
+
