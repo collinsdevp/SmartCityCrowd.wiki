@@ -10,7 +10,7 @@
 
 **Step 4.1**  if you dont see any thing, uncheck the "Group items by category"
 
-**Step 5** download android sdk to linkto eclipse
+**Step 5** download android sdk to link to eclipse
 
 **Step 5.1** go to window> preferences> android and point to android sdk
 
